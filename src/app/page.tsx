@@ -18,16 +18,16 @@ import { Shield, Sparkles, Star } from "lucide-react";
 export default function LandingPage() {
   return (
     <ThemeProvider
-        defaultButtonVariant="text-shift"
+        defaultButtonVariant="directional-hover"
         defaultTextAnimation="entrance-slide"
         borderRadius="pill"
-        contentWidth="small"
-        sizing="medium"
+        contentWidth="mediumLarge"
+        sizing="mediumLargeSizeLargeTitles"
         background="floatingGradient"
         cardStyle="gradient-bordered"
-        primaryButtonStyle="shadow"
+        primaryButtonStyle="radial-glow"
         secondaryButtonStyle="glass"
-        headingFontWeight="semibold"
+        headingFontWeight="extrabold"
     >
       <ReactLenis root>
   <div id="nav" data-section="nav">
